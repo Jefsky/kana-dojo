@@ -394,7 +394,31 @@
   "romaji": "Raku areba ku ari",
   "english": "With comfort comes hardship",
   "meaning": "Life has ups and downs"
-}
+},
+    {
+        "japanese": "雨降って地固まる",
+        "romaji": "Ame futte ji katamaru",
+        "english": "After the rain, the ground hardens",
+        "meaning": "Hard times make relationships stronger"
+    },
+    {
+        "japanese": "鬼に金棒",
+        "romaji": "Oni ni kanabou",
+        "english": "An iron club to an ogre",
+        "meaning": "Adding strength to the strong"
+    },
+    {
+        "japanese": "縁は異なもの味なもの",
+        "romaji": "En wa inamono aji na mono",
+        "english": "Fate is strange yet delightful",
+        "meaning": "Unexpected connections can be good"
+    },
+    {
+        "japanese": "旅は道連れ世は情け",
+        "romaji": "Tabi wa michizure yo wa nasake",
+        "english": "Travel needs companions; life needs kindness",
+        "meaning": "Relationships and compassion matter"
+    }
 ]
 
 
